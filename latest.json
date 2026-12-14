@@ -1,0 +1,12 @@
+{
+  "version": "2026.12.14.3",
+  "url": "https://raw.githubusercontent.com/hok0jo/zalo-translator-original/main/release/ZaloTranslatorOriginal-2026.12.14.3-win-x64.zip",
+  "sha256": "2c1621d0c1649c585e1663a71cdc50f032298f85ab8e535ab9d01dd2ed2fd04b",
+  "files": {
+    "ZaloTranslatorOriginal.exe": "5515e448b2a0db67b5fad0b5a21eb36705ad405ce44a4c16763f7196b72b28a8",
+    "zalo-translate.js": "368f131fbc077b6102a4ab8f7bdaf961ea594ca81bbfd6f641e6dbea503b72dc",
+    "zt-openai-main.js": "b9c56efd7421ee6f3f0d8c570d6cc99af317b775e1ad6b03856a6df15cefc5f3",
+    "zt-openai-preload.js": "ec631585b16330495a9bd02f44055ad936c73fc77e46005fe8136f6d1e66f59e"
+  },
+  "signature": "f799b58631447537fc019aab0fdc2d3db686ec4d442400f57ccf175e7f7c562d7f16fe381b1e86c35473b8222644f4da9190c5bb7ce0ab2fa13c52159d729503"
+}
