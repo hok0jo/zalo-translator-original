@@ -2,7 +2,7 @@
 
 원본 Zalo PC에 번역 기능을 적용하는 Windows 배포 파일입니다.
 
-최신 설치 파일: [ZaloTranslatorOriginal-2026.12.21.1-win-x64.zip](release/ZaloTranslatorOriginal-2026.12.21.1-win-x64.zip)
+최신 설치 파일: [ZaloTranslatorOriginal-2026.12.21.2-win-x64.zip](release/ZaloTranslatorOriginal-2026.12.21.2-win-x64.zip)
 
 ZIP 전체를 한 폴더에 압축 해제하고 `ZaloTranslatorOriginal.exe`를 실행합니다. Zalo는 트레이에서도 완전히 종료해 두어야 합니다. 이 버전을 한 번 설치하면 이후에는 평소의 원본 Zalo 아이콘으로 사용합니다. Zalo를 완전히 닫을 때 새 번역기를 확인하고, 다음에 일반 Zalo를 열면 업데이트 완료 알림이 표시됩니다. ⚙ 번역 설정에서 현재 버전도 확인할 수 있습니다. 번역이 실패하면 Zalo·번역기 버전을 화면에 표시합니다. 설치가 겹치거나 Zalo가 다시 실행되면 기존 번역 파일을 유지합니다. 대화 중에는 재시작하지 않습니다.
 
