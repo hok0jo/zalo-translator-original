@@ -1,12 +1,12 @@
 {
-  "version": "2026.12.26.1",
-  "url": "https://raw.githubusercontent.com/hok0jo/zalo-translator-original/main/release/ZaloTranslatorOriginal-2026.12.26.1-win-x64.zip",
-  "sha256": "ef373e2e8869a71787007e5d708775e86e5446766b6d336f210aca7becdece1c",
+  "version": "2026.12.26.2",
+  "url": "https://raw.githubusercontent.com/hok0jo/zalo-translator-original/main/release/ZaloTranslatorOriginal-2026.12.26.2-win-x64.zip",
+  "sha256": "e6d74403393b32dad6d3648f7fb87eff16b0b4124b3999f9a9f38e26c89e01a7",
   "files": {
-    "ZaloTranslatorOriginal.exe": "aa9348dc37e5e27e7422473bcea250f39c36e92265b1ba8ac99b0076c1a7aebf",
+    "ZaloTranslatorOriginal.exe": "28abfdfb1b6b7234c2333efea53a5dfdb19bd17dca7255171df18915313b7804",
     "zalo-translate.js": "33fc63eaf5aa229f5c94f638d099c4c93eefff0dd2927d7f69fe257f197d6cb7",
-    "zt-openai-main.js": "e0b43550878fa64dc14b21bd1802b10975c1844d2c11b34ec92a866e78f41bb6",
+    "zt-openai-main.js": "a2d8fe83ea21196dbdb194137362d06a11ddd8d95644b493bb341008e3b0c10d",
     "zt-openai-preload.js": "e8c887922bafde0de6f7ba618c23fa1027a5911e0248e18353a60f3595888d70"
   },
-  "signature": "af12475daee38e39b7ac1695d564c5cfdb4bf4a89716d2cfc93ac362e5850663ec4c0ec0cff984cd0c0e46209cc8600ba920ee2086983be6f9a95fb5c64f0708"
+  "signature": "da6126f690e114808e84e9a1e1bb33c74a503fc88e3dfdde0860df0cb14642d67419be5615687602740e15dbd258a0fc25db592e4a1fd83a6a79fe7106b00e04"
 }
